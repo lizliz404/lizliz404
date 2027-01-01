@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="./assets/lizliz.svg" width="480" alt="LizLiz" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.png" />
+    <img src="./assets/banner-light.png" width="100%" alt="LizLiz" />
+  </picture>
 </p>
 
 <p align="center">
