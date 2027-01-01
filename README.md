@@ -53,4 +53,4 @@
 
 ### Contact
 
-<samp>邮箱待补 · <a href="https://x.com/lizliz404">X @lizliz404</a></samp>
+<samp><a href="mailto:liz041218888@gmail.com">liz041218888@gmail.com</a> · <a href="https://x.com/lizliz404">X @lizliz404</a></samp>
